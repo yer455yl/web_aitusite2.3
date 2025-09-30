@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AITU - Programs</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+   /* Tuition Fees Section */
+.tuition {
+  text-align: center;
+  margin: 40px 0;
+}
+.tuition h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+.tuition-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.tuition-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 25px;          /* увеличили внутренний отступ */
+  width: 300px;                /* карточки шире */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+  text-align: center;
+}
+.tuition-card:hover {
+  transform: translateY(-5px);
+}
+.tuition-card img {
+  max-height: 120px;           /* ограничение по высоте */
+  width: auto;                 /* авто ширина */
+  margin-bottom: 15px;
+  object-fit: contain;         /* вписывается без обрезки */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;          /* выравнивание по центру */
+}
+.tuition-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+.tuition-card p {
+  font-size: 1rem;
+  color: #555;
+}
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="logo-text">
+    <img src="IMG_1585.PNG" alt="AITU Logo" class="logo">
+    <div class="title">
+      <h1>Astana IT University</h1>
+      <p>Driving Innovation and Digital Future of Kazakhstan</p>
+    </div>
+  </div>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="history.html">History</a></li>
+      <li><a href="programs.html" class="active">Programs</a></li>
+      <li><a href="feedback.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Tuition Fees Section -->
+<section class="tuition">
+  <h2>Tuition Fees for the 2025–2026 Academic Year</h2>
+  <div class="tuition-cards">
+    <div class="tuition-card">
+      <img src="bachelor.jpg" alt="Bachelor program">
+      <h3>Bachelor's Degree</h3>
+      <p>2,500,000 KZT per year</p>
+    </div>
+    <div class="tuition-card">
+      <img src="master.jpg" alt="Master program">
+      <h3>Master's Degree</h3>
+      <p>2,750,000 KZT per year</p>
+    </div>
+    <div class="tuition-card">
+      <img src="phd.jpg" alt="PhD program">
+      <h3>Doctoral Degree (PhD)</h3>
+      <p>3,500,000 KZT per year</p>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+  <h2>Programs at AITU</h2>
+  <p>Here are the main educational programs offered at Astana IT University:</p>
+
+  <!-- Table -->
+  <table class="grades">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Code</th>
+        <th>Profile Subjects</th>
+        <th>Passing Score</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- IT -->
+      <tr><td colspan="4" class="category-title">Information Technology</td></tr>
+      <tr><td>Computer Science</td><td>6B06101</td><td>Math, Informatics</td><td>80</td></tr>
+      <tr><td>Software Engineering</td><td>6B06102</td><td>Math, Informatics</td><td>80</td></tr>
+      <tr><td>Big Data Analysis</td><td>6B06103</td><td>Math, Informatics</td><td>80</td></tr>
+      <tr><td>Media Technologies</td><td>6B06105</td><td>Math, Informatics</td><td>80</td></tr>
+      <tr><td>Mathematical and Computational Science</td><td>6B06106</td><td>Math, Informatics</td><td>80</td></tr>
+      <tr><td>Big Data in Healthcare</td><td>6B06801</td><td>Math, Informatics</td><td>80 (paid only)</td></tr>
+
+      <!-- IS -->
+      <tr><td colspan="4" class="category-title">Information Security</td></tr>
+      <tr><td>Cybersecurity</td><td>6B06301</td><td>Math, Informatics</td><td>85</td></tr>
+      <tr><td>Smart Security Technologies</td><td>6B06302</td><td>Math, Informatics</td><td>85</td></tr>
+
+      <!-- Communication -->
+      <tr><td colspan="4" class="category-title">Communication and Technologies</td></tr>
+      <tr><td>Smart Technologies</td><td>6B06202</td><td>Math, Physics</td><td>70</td></tr>
+
+      <!-- Electronics -->
+      <tr><td colspan="4" class="category-title">Electronics and Automation</td></tr>
+      <tr><td>Industrial Internet of Things</td><td>6B07101</td><td>Math, Physics</td><td>70</td></tr>
+      <tr><td>Electronic Engineering</td><td>6B07102</td><td>Math, Physics</td><td>70</td></tr>
+
+      <tr><td colspan="4" class="category-title">Energy Engineering</td></tr>
+      <tr><td>Digital Technologies in Nuclear Power Engineering</td><td>6B07103</td><td>Math, Physics</td><td>70</td></tr>
+
+      <!-- Management -->
+      <tr><td colspan="4" class="category-title">Management and Business</td></tr>
+      <tr><td>IT Management</td><td>6B04101</td><td>Math, Geography</td><td>60</td></tr>
+      <tr><td>IT Entrepreneurship</td><td>6B04102</td><td>Math, Geography</td><td>60</td></tr>
+      <tr><td>AI Business</td><td>6B04103</td><td>Math, Geography</td><td>60</td></tr>
+      <tr><td>Digital Public Administration</td><td>6B04104</td><td>Math, Geography</td><td>60</td></tr>
+
+      <!-- Journalism -->
+      <tr><td colspan="4" class="category-title">Journalism</td></tr>
+      <tr>
+        <td>Digital Journalism</td>
+        <td>6B03201</td>
+        <td>Creative Exams</td>
+        <td>60</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Task 4: Portfolio Cards -->
+  <h2 style="margin-top:40px;">Explore Programs</h2>
+  <div class="portfolio">
+    <div class="project">
+      <h3>Computer Science</h3>
+      <p>Focus on algorithms, AI, and system design.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="project">
+      <h3>Cybersecurity</h3>
+      <p>Protect systems and data from cyber threats.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="project">
+      <h3>Software Engineering</h3>
+      <p>Develop scalable and modern applications.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="project">
+      <h3>AI Business</h3>
+      <p>Bridge technology and entrepreneurship with AI.</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>© Tribute page created for educational project by Yerassyl Aman.</p>
+</footer>
+</body>
+</html>
